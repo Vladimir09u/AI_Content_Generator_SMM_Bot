@@ -27,6 +27,11 @@ python smm_bot.py
 
 SMM agencies, personal brands, and DTC companies that need consistent content velocity.
 
+## Contact
+
+[![Telegram](https://img.shields.io/badge/Telegram-@CrazyITvladimir-26A5E4?logo=telegram&logoColor=white)](https://t.me/CrazyITvladimir)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+77478948407-25D366?logo=whatsapp&logoColor=white)](https://wa.me/77478948407)
+
 ---
 
 © Crazy Vladimir IT — Creative automation that never sleeps.
